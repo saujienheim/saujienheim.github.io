@@ -574,7 +574,7 @@
   var currentStep = 1;
   var lastCopyStr = "";
   var submitting = false;
-  var FORM_ENDPOINT = "https://formsubmit.co/ajax/sinhwa9865@naver.com";
+  var FORM_ENDPOINT = "https://formsubmit.co/ajax/sh1986@naver.com";
   var FORM_SUBJECT = "[사우역 지엔하임] 새 방문예약 접수";
   var COMPLEX_NAME = "김포 사우역 지엔하임";
   var ICON_CHECK = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11"/></svg>';
