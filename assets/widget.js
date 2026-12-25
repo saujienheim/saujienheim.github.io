@@ -552,6 +552,15 @@
     if (t.closest("[data-hv-close-bot]")) { e.preventDefault(); closeBot(); return; }
     if (t.closest("[data-hv-close-visit]")) { e.preventDefault(); closeVisit(); return; }
   });
+  /* 페이지 본문·헤더·HERO·RESERVATION·하단 고정 바의 [data-hv-open-visit] 버튼 → 방문예약 모달 직결(AI 상담창 거치지 않음) */
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var trigger = t.closest("[data-hv-open-visit]");
+    if (!trigger || root.contains(trigger)) return;
+    e.preventDefault();
+    openVisit();
+  });
   document.addEventListener("keydown", function (e) {
     if (e.key !== "Escape") return;
     if (!visitModal.hidden) closeVisit();
